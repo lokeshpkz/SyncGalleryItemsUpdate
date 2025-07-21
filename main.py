@@ -31,7 +31,7 @@ def add_items():
             return jsonify({"error": "Exactly 15 item IDs required"}), 400
 
         try:
-            jwt_api_url = f"https://jwt.falconx64.com/access_token={access_token}&key=zbi"
+            jwt_api_url = f"https://jwt.falconx64.com/access_token={access_token}&key=l9lawi"
             jwt_response = requests.get(jwt_api_url, timeout=10)
 
             if jwt_response.status_code != 200:
