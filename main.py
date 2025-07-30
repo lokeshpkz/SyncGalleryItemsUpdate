@@ -9,7 +9,7 @@ import data_pb2
 #━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 app = Flask(__name__)
 
-freefire_version = "OB49"
+freefire_version = "OB50"
 
 # Protobuf definitions
 
